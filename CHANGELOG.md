@@ -8,6 +8,8 @@ All notable changes to this project are documented in this file.
 
 - Allowed empty content for social reactions such as likes and reposts, so a
   valid reaction can no longer make the remote moderation listing unavailable.
+- Matched the custom moderation table, status tags, controls, and empty state
+  to Kirby Panel's light and dark themes to retain readable contrast.
 
 ### Added
 

@@ -54,9 +54,7 @@ panel.plugin('polbeo/kirby-komments-remote-moderation', {
           this.loading = true;
           try {
             const response = await this.$panel.api.get(`komments-remote-moderation/${this.selectedSourceId}/pending`);
-            this.entries = Array.isArray(response.data)
-              ? response.data.filter((entry) => entry.status !== 'PUBLISHED')
-              : [];
+            this.entries = Array.isArray(response.data) ? response.data : [];
           } catch (_error) {
             this.entries = [];
             this.$panel.notification.error(this.$t('polbeo.komments-remote-moderation.error.remote-unavailable'));
